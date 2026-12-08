@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.key
+log.txt
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
